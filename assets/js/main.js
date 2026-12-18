@@ -59,19 +59,21 @@ const translations = {
     "projects.badgeCollaborative": "Colaborativo",
     "projects.badgeDistributed": "Sistemas Distribuidos",
     "projects.badgeIndividual": "Individual",
-    "projects.teamupText1":
-      "Plataforma web orientada a la gestión de actividades extracurriculares, clubes, concursos y equipos dentro de la comunidad universitaria.",
-    "projects.teamupText2":
-      "Integra módulos de usuarios, actividades, inscripciones y organización de información mediante Laravel y tecnologías web.",
+    "projects.badgeBigData": "Procesamiento Masivo de Datos",
+    "projects.badgeUees": "Proyecto UEES",
+    "projects.visioTitle": "VISIO — Alerta temprana de brotes",
+    "projects.visioText":
+      "Sistema Big Data que estima el riesgo de brotes de dengue y leptospirosis por provincia en Ecuador, con Hadoop, Kafka, Spark Streaming, modelos de Spark MLlib y un dashboard web.",
+    "projects.planningTitle": "Planificación Académica y Reservas de Espacios",
+    "projects.planningText":
+      "Sistema para organizar la planificación académica y gestionar la reserva de aulas, laboratorios y demás espacios de la universidad.",
+    "projects.happcText":
+      "Videojuego 2D para Windows hecho en Unity y C#, con un nivel de aventura con obstáculos generados dinámicamente y un jefe final con ataques y proyectiles.",
+    "projects.teamupText":
+      "Plataforma web en Laravel para gestionar actividades extracurriculares, clubes, concursos y equipos, con módulos de usuarios, actividades e inscripciones.",
     "projects.inventoryTitle": "Sistema de Inventario Distribuido",
-    "projects.inventoryText1":
-      "Sistema de inventario desarrollado con una arquitectura basada en servicios, contenedores y comunicación entre componentes.",
-    "projects.inventoryText2":
-      "El proyecto trabaja con Docker, PostgreSQL e interfaz web para administrar productos, movimientos y disponibilidad.",
-    "projects.prologText1":
-      "Aplicación web que conecta Laravel con una base de conocimiento en Prolog para representar personajes, enemigos, misiones, armas y reglas de juego.",
-    "projects.prologText2":
-      "Combina desarrollo web con programación lógica para resolver consultas y decisiones dentro del sistema.",
+    "projects.inventoryText":
+      "Inventario con arquitectura basada en servicios y contenedores Docker, PostgreSQL e interfaz web para administrar productos, movimientos y disponibilidad.",
     "projects.repo": "Ver repositorio →",
 
     "subjects.kicker": "Materias",
@@ -86,11 +88,17 @@ const translations = {
     "subjects.dropdownLabel": "Selecciona una materia",
     "subjects.optionProgramming": "Lenguajes de Programación",
     "subjects.optionDistributed": "Sistemas Distribuidos",
+    "subjects.optionBigData": "Procesamiento Masivo de Datos",
     "subjects.optionDataStructures": "Estructura de Datos",
     "subjects.optionOperatingSystems": "Sistemas Operativos",
 
     "activity.teamup":
       "Aplicación web colaborativa para organizar actividades, clubes y equipos estudiantiles.",
+    "activity.happc":
+      "Videojuego 2D en Unity y C# con nivel de aventura y un jefe final, desarrollado en equipo.",
+    "activity.visioTitle": "VISIO — Alerta temprana de brotes",
+    "activity.visio":
+      "Sistema Big Data con Hadoop, Kafka y Spark para estimar el riesgo de brotes de dengue y leptospirosis en Ecuador.",
     "activity.prologLaravel":
       "Proyecto que integra Laravel con Prolog para trabajar reglas, misiones y consultas lógicas.",
     "activity.aiEngine":
@@ -121,6 +129,16 @@ const translations = {
     "achievements.awsText":
       "Badge de formación en Data Engineering con 40 horas completadas.",
     "achievements.awsAlt": "Insignia AWS Academy Data Engineering",
+    "achievements.winnerTag": "Hackathon · Ganadora",
+    "achievements.vthacksText":
+      "Proyecto ganador en VTHacks 2026, el hackathon de Virginia Tech, con GameSense.",
+    "achievements.devpost": "Ver en Devpost →",
+    "achievements.awsDevText":
+      "Badge de formación en desarrollo de aplicaciones en la nube con 40 horas completadas.",
+    "achievements.awsDevAlt": "Insignia AWS Academy Cloud Developing",
+    "achievements.awsWebText":
+      "Badge de formación en construcción de aplicaciones web en AWS con 12 horas completadas.",
+    "achievements.awsWebAlt": "Insignia AWS Academy Cloud Web Application Builder",
     "achievements.view": "Ver →",
 
     "contact.kicker": "Contacto",
@@ -135,6 +153,8 @@ const translations = {
     "preview.michiganTitle": "Michigan Language Assessment — ECCE B2",
     "preview.spacehackTitle": "SpaceHACK for Sustainability 2025",
     "preview.awsTitle": "AWS Academy Data Engineering",
+    "preview.awsDevTitle": "AWS Academy Cloud Developing",
+    "preview.awsWebTitle": "AWS Academy Cloud Web Application Builder",
     "preview.loading": "Cargando vista previa…",
     "preview.error":
       "No se pudo mostrar la vista previa aquí. Usa el botón “Descargar” para abrir el certificado.",
@@ -202,19 +222,21 @@ const translations = {
     "projects.badgeCollaborative": "Collaborative",
     "projects.badgeDistributed": "Distributed Systems",
     "projects.badgeIndividual": "Individual",
-    "projects.teamupText1":
-      "Web platform focused on managing extracurricular activities, clubs, competitions, and teams within the university community.",
-    "projects.teamupText2":
-      "It integrates user, activity, registration, and information organization modules using Laravel and web technologies.",
+    "projects.badgeBigData": "Big Data Processing",
+    "projects.badgeUees": "UEES project",
+    "projects.visioTitle": "VISIO — Outbreak early warning",
+    "projects.visioText":
+      "Big Data system that estimates dengue and leptospirosis outbreak risk by province in Ecuador, using Hadoop, Kafka, Spark Streaming, Spark MLlib models, and a web dashboard.",
+    "projects.planningTitle": "Academic Planning and Space Booking",
+    "projects.planningText":
+      "System for organizing academic planning and managing bookings of classrooms, labs, and other university spaces.",
+    "projects.happcText":
+      "2D game for Windows built with Unity and C#, featuring an adventure level with dynamically generated obstacles and a final boss with attacks and projectiles.",
+    "projects.teamupText":
+      "Laravel web platform for managing extracurricular activities, clubs, competitions, and teams, with user, activity, and registration modules.",
     "projects.inventoryTitle": "Distributed Inventory System",
-    "projects.inventoryText1":
-      "Inventory system developed with a service-based architecture, containers, and communication between components.",
-    "projects.inventoryText2":
-      "The project uses Docker, PostgreSQL, and a web interface to manage products, movements, and availability.",
-    "projects.prologText1":
-      "Web application that connects Laravel with a Prolog knowledge base to represent characters, enemies, missions, weapons, and game rules.",
-    "projects.prologText2":
-      "It combines web development with logic programming to solve queries and decisions within the system.",
+    "projects.inventoryText":
+      "Inventory with a service-based architecture, Docker containers, PostgreSQL, and a web interface to manage products, movements, and availability.",
     "projects.repo": "View repository →",
 
     "subjects.kicker": "Courses",
@@ -229,11 +251,17 @@ const translations = {
     "subjects.dropdownLabel": "Select a course",
     "subjects.optionProgramming": "Programming Languages",
     "subjects.optionDistributed": "Distributed Systems",
+    "subjects.optionBigData": "Big Data Processing",
     "subjects.optionDataStructures": "Data Structures",
     "subjects.optionOperatingSystems": "Operating Systems",
 
     "activity.teamup":
       "Collaborative web application for organizing activities, clubs, and student teams.",
+    "activity.happc":
+      "2D game built with Unity and C#, with an adventure level and a final boss, developed as a team.",
+    "activity.visioTitle": "VISIO — Outbreak early warning",
+    "activity.visio":
+      "Big Data system using Hadoop, Kafka, and Spark to estimate dengue and leptospirosis outbreak risk in Ecuador.",
     "activity.prologLaravel":
       "Project that integrates Laravel with Prolog to work with rules, missions, and logic queries.",
     "activity.aiEngine":
@@ -264,6 +292,16 @@ const translations = {
     "achievements.awsText":
       "Data Engineering training badge with 40 completed hours.",
     "achievements.awsAlt": "AWS Academy Data Engineering badge",
+    "achievements.winnerTag": "Hackathon · Winner",
+    "achievements.vthacksText":
+      "Winning project at VTHacks 2026, Virginia Tech's hackathon, with GameSense.",
+    "achievements.devpost": "View on Devpost →",
+    "achievements.awsDevText":
+      "Cloud application development training badge with 40 completed hours.",
+    "achievements.awsDevAlt": "AWS Academy Cloud Developing badge",
+    "achievements.awsWebText":
+      "Web application building on AWS training badge with 12 completed hours.",
+    "achievements.awsWebAlt": "AWS Academy Cloud Web Application Builder badge",
     "achievements.view": "View →",
 
     "contact.kicker": "Contact",
@@ -278,6 +316,8 @@ const translations = {
     "preview.michiganTitle": "Michigan Language Assessment — ECCE B2",
     "preview.spacehackTitle": "SpaceHACK for Sustainability 2025",
     "preview.awsTitle": "AWS Academy Data Engineering",
+    "preview.awsDevTitle": "AWS Academy Cloud Developing",
+    "preview.awsWebTitle": "AWS Academy Cloud Web Application Builder",
     "preview.loading": "Loading preview…",
     "preview.error":
       "The preview could not be displayed here. Use the “Download” button to open the certificate.",
