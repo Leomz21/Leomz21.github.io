@@ -60,20 +60,18 @@ const translations = {
     "projects.badgeDistributed": "Sistemas Distribuidos",
     "projects.badgeIndividual": "Individual",
     "projects.badgeBigData": "Procesamiento Masivo de Datos",
-    "projects.badgeUees": "Proyecto UEES",
-    "projects.visioTitle": "VISIO — Alerta temprana de brotes",
+    "projects.badgeWebApps": "Desarrollo de Aplicaciones Web",
     "projects.visioText":
-      "Sistema Big Data que estima el riesgo de brotes de dengue y leptospirosis por provincia en Ecuador, con Hadoop, Kafka, Spark Streaming, modelos de Spark MLlib y un dashboard web.",
-    "projects.planningTitle": "Planificación Académica y Reservas de Espacios",
-    "projects.planningText":
-      "Sistema para organizar la planificación académica y gestionar la reserva de aulas, laboratorios y demás espacios de la universidad.",
+      "Sistema Big Data de alerta temprana que estima el riesgo de brotes de dengue y leptospirosis por provincia en Ecuador, con Hadoop, Kafka, Spark y modelos de Spark MLlib.",
+    "projects.spareText":
+      "Sistema de planificación académica y reservas de espacios de la UEES, integrado por 5 equipos con Angular, NestJS, PostgreSQL y Docker, probado con horarios reales.",
     "projects.happcText":
       "Videojuego 2D para Windows hecho en Unity y C#, con un nivel de aventura con obstáculos generados dinámicamente y un jefe final con ataques y proyectiles.",
     "projects.teamupText":
       "Plataforma web en Laravel para gestionar actividades extracurriculares, clubes, concursos y equipos, con módulos de usuarios, actividades e inscripciones.",
     "projects.inventoryTitle": "Sistema de Inventario Distribuido",
     "projects.inventoryText":
-      "Inventario con arquitectura basada en servicios y contenedores Docker, PostgreSQL e interfaz web para administrar productos, movimientos y disponibilidad.",
+      "Inventario con microservicios en contenedores Docker sobre equipos separados, conectados por Tailscale, con Node.js, Express y PostgreSQL.",
     "projects.repo": "Ver repositorio →",
 
     "subjects.kicker": "Materias",
@@ -89,6 +87,7 @@ const translations = {
     "subjects.optionProgramming": "Lenguajes de Programación",
     "subjects.optionDistributed": "Sistemas Distribuidos",
     "subjects.optionBigData": "Procesamiento Masivo de Datos",
+    "subjects.optionWebApps": "Desarrollo de Aplicaciones Web",
     "subjects.optionDataStructures": "Estructura de Datos",
     "subjects.optionOperatingSystems": "Sistemas Operativos",
 
@@ -96,7 +95,8 @@ const translations = {
       "Aplicación web colaborativa para organizar actividades, clubes y equipos estudiantiles.",
     "activity.happc":
       "Videojuego 2D en Unity y C# con nivel de aventura y un jefe final, desarrollado en equipo.",
-    "activity.visioTitle": "VISIO — Alerta temprana de brotes",
+    "activity.spare":
+      "Planificación académica, horarios y reservas de espacios de la UEES con Angular, NestJS y PostgreSQL.",
     "activity.visio":
       "Sistema Big Data con Hadoop, Kafka y Spark para estimar el riesgo de brotes de dengue y leptospirosis en Ecuador.",
     "activity.prologLaravel":
@@ -132,12 +132,11 @@ const translations = {
     "achievements.winnerTag": "Hackathon · Ganadora",
     "achievements.vthacksText":
       "Proyecto ganador en VTHacks 2026, el hackathon de Virginia Tech, con GameSense.",
-    "achievements.devpost": "Ver en Devpost →",
     "achievements.awsDevText":
-      "Badge de formación en desarrollo de aplicaciones en la nube con 40 horas completadas.",
+      "Badge de formación en Cloud Developing con 40 horas completadas.",
     "achievements.awsDevAlt": "Insignia AWS Academy Cloud Developing",
     "achievements.awsWebText":
-      "Badge de formación en construcción de aplicaciones web en AWS con 12 horas completadas.",
+      "Badge de formación en Cloud Web Application Builder con 12 horas completadas.",
     "achievements.awsWebAlt": "Insignia AWS Academy Cloud Web Application Builder",
     "achievements.view": "Ver →",
 
@@ -223,20 +222,18 @@ const translations = {
     "projects.badgeDistributed": "Distributed Systems",
     "projects.badgeIndividual": "Individual",
     "projects.badgeBigData": "Big Data Processing",
-    "projects.badgeUees": "UEES project",
-    "projects.visioTitle": "VISIO — Outbreak early warning",
+    "projects.badgeWebApps": "Web Application Development",
     "projects.visioText":
-      "Big Data system that estimates dengue and leptospirosis outbreak risk by province in Ecuador, using Hadoop, Kafka, Spark Streaming, Spark MLlib models, and a web dashboard.",
-    "projects.planningTitle": "Academic Planning and Space Booking",
-    "projects.planningText":
-      "System for organizing academic planning and managing bookings of classrooms, labs, and other university spaces.",
+      "Big Data early warning system that estimates dengue and leptospirosis outbreak risk by province in Ecuador, using Hadoop, Kafka, Spark, and Spark MLlib models.",
+    "projects.spareText":
+      "Academic planning and space booking system for UEES, built by 5 teams with Angular, NestJS, PostgreSQL, and Docker, and tested with real schedules.",
     "projects.happcText":
       "2D game for Windows built with Unity and C#, featuring an adventure level with dynamically generated obstacles and a final boss with attacks and projectiles.",
     "projects.teamupText":
       "Laravel web platform for managing extracurricular activities, clubs, competitions, and teams, with user, activity, and registration modules.",
     "projects.inventoryTitle": "Distributed Inventory System",
     "projects.inventoryText":
-      "Inventory with a service-based architecture, Docker containers, PostgreSQL, and a web interface to manage products, movements, and availability.",
+      "Microservice-based inventory in Docker containers on separate machines, connected through Tailscale, with Node.js, Express, and PostgreSQL.",
     "projects.repo": "View repository →",
 
     "subjects.kicker": "Courses",
@@ -252,6 +249,7 @@ const translations = {
     "subjects.optionProgramming": "Programming Languages",
     "subjects.optionDistributed": "Distributed Systems",
     "subjects.optionBigData": "Big Data Processing",
+    "subjects.optionWebApps": "Web Application Development",
     "subjects.optionDataStructures": "Data Structures",
     "subjects.optionOperatingSystems": "Operating Systems",
 
@@ -259,7 +257,8 @@ const translations = {
       "Collaborative web application for organizing activities, clubs, and student teams.",
     "activity.happc":
       "2D game built with Unity and C#, with an adventure level and a final boss, developed as a team.",
-    "activity.visioTitle": "VISIO — Outbreak early warning",
+    "activity.spare":
+      "Academic planning, scheduling, and space booking for UEES with Angular, NestJS, and PostgreSQL.",
     "activity.visio":
       "Big Data system using Hadoop, Kafka, and Spark to estimate dengue and leptospirosis outbreak risk in Ecuador.",
     "activity.prologLaravel":
@@ -295,12 +294,11 @@ const translations = {
     "achievements.winnerTag": "Hackathon · Winner",
     "achievements.vthacksText":
       "Winning project at VTHacks 2026, Virginia Tech's hackathon, with GameSense.",
-    "achievements.devpost": "View on Devpost →",
     "achievements.awsDevText":
-      "Cloud application development training badge with 40 completed hours.",
+      "Cloud Developing training badge with 40 completed hours.",
     "achievements.awsDevAlt": "AWS Academy Cloud Developing badge",
     "achievements.awsWebText":
-      "Web application building on AWS training badge with 12 completed hours.",
+      "Cloud Web Application Builder training badge with 12 completed hours.",
     "achievements.awsWebAlt": "AWS Academy Cloud Web Application Builder badge",
     "achievements.view": "View →",
 

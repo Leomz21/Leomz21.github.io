@@ -488,7 +488,7 @@ p {
 
 .project-card {
   grid-column: span 2;
-  padding: 22px 24px;
+  padding: 18px 20px 20px;
   display: flex;
   flex-direction: column;
 }
@@ -497,17 +497,21 @@ p {
   grid-column: span 3;
 }
 
+.project-card h3 {
+  font-size: 1.06rem;
+}
+
 .project-card .btn {
-  min-height: 40px;
-  padding: 0 16px;
-  font-size: 0.9rem;
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 0.86rem;
 }
 
 .project-meta {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 14px 0 6px;
+  margin: 10px 0 4px;
 }
 
 .badge {
@@ -530,9 +534,9 @@ p {
 }
 
 .project-card p {
-  margin: 8px 0 18px;
-  font-size: 0.93rem;
-  line-height: 1.65;
+  margin: 6px 0 14px;
+  font-size: 0.9rem;
+  line-height: 1.6;
 }
 
 .project-card .btn {
@@ -740,8 +744,7 @@ p {
 }
 
 .achievement-card {
-  padding: 24px 24px 26px;
-  min-height: 240px;
+  padding: 18px 20px 20px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -759,8 +762,8 @@ p {
   background: var(--lilac-soft);
   border: 1px solid var(--lilac-line);
   border-radius: 999px;
-  padding: 5px 12px;
-  margin-bottom: 16px;
+  padding: 4px 11px;
+  margin-bottom: 12px;
 }
 
 .achievement-head {
@@ -769,16 +772,16 @@ p {
   justify-content: space-between;
   gap: 14px;
   width: 100%;
-  min-height: 58px;
+  min-height: 44px;
 }
 
 .achievement-head h3 {
-  font-size: 1.08rem;
+  font-size: 1.02rem;
 }
 
 .achievement-thumb {
-  width: 52px;
-  height: 52px;
+  width: 44px;
+  height: 44px;
   object-fit: contain;
   border-radius: 12px;
   padding: 4px;
@@ -788,16 +791,16 @@ p {
 }
 
 .achievement-card p {
-  font-size: 0.93rem;
-  margin: 10px 0 18px;
-  min-height: 52px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 6px 0 14px;
 }
 
 .achievement-card .btn {
   margin-top: auto;
-  min-height: 40px;
-  padding: 0 16px;
-  font-size: 0.9rem;
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 0.86rem;
 }
 
 /* Logro destacado (hackathon ganada): etiqueta en azul */

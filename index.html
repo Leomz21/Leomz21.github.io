@@ -16,7 +16,7 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/style.css?v=20261218" />
   </head>
 
   <body>
@@ -227,7 +227,7 @@
 
           <div class="projects-grid">
             <article class="project-card">
-              <h3 data-i18n="projects.visioTitle">VISIO — Alerta temprana de brotes</h3>
+              <h3>VISIO</h3>
               <div class="project-meta">
                 <span class="badge badge-blue" data-i18n="projects.badgeBigData">
                   Procesamiento Masivo de Datos
@@ -237,9 +237,9 @@
                 </span>
               </div>
               <p data-i18n="projects.visioText">
-                Sistema Big Data que estima el riesgo de brotes de dengue y
-                leptospirosis por provincia en Ecuador, con Hadoop, Kafka,
-                Spark Streaming, modelos de Spark MLlib y un dashboard web.
+                Sistema Big Data de alerta temprana que estima el riesgo de
+                brotes de dengue y leptospirosis por provincia en Ecuador, con
+                Hadoop, Kafka, Spark y modelos de Spark MLlib.
               </p>
               <a
                 class="btn btn-secondary"
@@ -253,19 +253,19 @@
             </article>
 
             <article class="project-card">
-              <h3 data-i18n="projects.planningTitle">Planificación Académica y Reservas de Espacios</h3>
+              <h3>SPARE</h3>
               <div class="project-meta">
-                <span class="badge badge-blue" data-i18n="projects.badgeUees">
-                  Proyecto UEES
+                <span class="badge badge-blue" data-i18n="projects.badgeWebApps">
+                  Desarrollo de Aplicaciones Web
                 </span>
                 <span class="badge badge-lilac" data-i18n="projects.badgeCollaborative">
                   Colaborativo
                 </span>
               </div>
-              <p data-i18n="projects.planningText">
-                Sistema para organizar la planificación académica y gestionar
-                la reserva de aulas, laboratorios y demás espacios de la
-                universidad.
+              <p data-i18n="projects.spareText">
+                Sistema de planificación académica y reservas de espacios de la
+                UEES, integrado por 5 equipos con Angular, NestJS, PostgreSQL y
+                Docker, probado con horarios reales.
               </p>
               <a
                 class="btn btn-secondary"
@@ -341,9 +341,9 @@
                 </span>
               </div>
               <p data-i18n="projects.inventoryText">
-                Inventario con arquitectura basada en servicios y contenedores
-                Docker, PostgreSQL e interfaz web para administrar productos,
-                movimientos y disponibilidad.
+                Inventario con microservicios en contenedores Docker sobre
+                equipos separados, conectados por Tailscale, con Node.js,
+                Express y PostgreSQL.
               </p>
               <a
                 class="btn btn-secondary"
@@ -408,9 +408,9 @@
                 href="https://devpost.com/software/gamesense-eput46"
                 target="_blank"
                 rel="noopener"
-                data-i18n="achievements.devpost"
+                data-i18n="achievements.view"
               >
-                Ver en Devpost →
+                Ver →
               </a>
             </article>
 
@@ -499,8 +499,8 @@
                 />
               </div>
               <p data-i18n="achievements.awsDevText">
-                Badge de formación en desarrollo de aplicaciones en la nube con
-                40 horas completadas.
+                Badge de formación en Cloud Developing con 40 horas
+                completadas.
               </p>
               <button
                 class="btn btn-secondary preview-btn"
@@ -528,8 +528,8 @@
                 />
               </div>
               <p data-i18n="achievements.awsWebText">
-                Badge de formación en construcción de aplicaciones web en AWS
-                con 12 horas completadas.
+                Badge de formación en Cloud Web Application Builder con 12
+                horas completadas.
               </p>
               <button
                 class="btn btn-secondary preview-btn"
@@ -659,6 +659,9 @@
                 <li class="subject-option" role="option" data-panel="bigdata" aria-selected="false" data-i18n="subjects.optionBigData">
                   Procesamiento Masivo de Datos
                 </li>
+                <li class="subject-option" role="option" data-panel="webapps" aria-selected="false" data-i18n="subjects.optionWebApps">
+                  Desarrollo de Aplicaciones Web
+                </li>
                 <li class="subject-option" role="option" data-panel="estructuras" aria-selected="false" data-i18n="subjects.optionDataStructures">
                   Estructura de Datos
                 </li>
@@ -742,12 +745,25 @@
             <div class="subject-panel" data-panel="bigdata">
               <div class="activity-grid">
                 <article class="activity-card">
-                  <h3 data-i18n="activity.visioTitle">VISIO — Alerta temprana de brotes</h3>
+                  <h3>VISIO</h3>
                   <p data-i18n="activity.visio">
                     Sistema Big Data con Hadoop, Kafka y Spark para estimar el
                     riesgo de brotes de dengue y leptospirosis en Ecuador.
                   </p>
                   <a class="activity-link" href="https://github.com/jvit04/Proyecto-Procesamiento-alerta-brotes" target="_blank" rel="noopener" data-i18n="activity.view">Ver →</a>
+                </article>
+              </div>
+            </div>
+
+            <div class="subject-panel" data-panel="webapps">
+              <div class="activity-grid">
+                <article class="activity-card">
+                  <h3>SPARE</h3>
+                  <p data-i18n="activity.spare">
+                    Planificación académica, horarios y reservas de espacios de
+                    la UEES con Angular, NestJS y PostgreSQL.
+                  </p>
+                  <a class="activity-link" href="https://github.com/uees-ucom351-po2-2026/Sistema-de-Planificacion-Academica-y-Reservas-de-Espacios" target="_blank" rel="noopener" data-i18n="activity.view">Ver →</a>
                 </article>
               </div>
             </div>
@@ -808,6 +824,6 @@
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js?v=20261218"></script>
   </body>
 </html>
